@@ -1,0 +1,32 @@
+Abstraction:- Functionality Hidding---Application Security Increase
+-------------
+
+			Two types of Abstraction
+			--------------------------
+1. 0 to 100% Abstraction		2. 100% Abstraction		
+---------------------------		---------------------------
+==> Abstract class			==> interface(Pure Abstraction)
+
+
+Abstract class:-
+---------------
+	1. Dm's
+	2. Constructor
+	3. abstract methods
+	4. non-abstract method
+	
+	
+Summary of Abstract Class Rules Description
+---------------------------------------------
+1. Cannot be instantiated.
+2. Can have both abstract and concrete methods.
+3. Subclasses must implement all abstract methods.
+4. Can have constructors (called during object creation).
+5. Can have static methods.
+6. Can have final methods (cannot be overridden).
+7. Can contain instance, final, and static variables.
+8. Can extend another abstract class.
+9. Can implement an interface.
+10. Cannot be declared final.
+
+

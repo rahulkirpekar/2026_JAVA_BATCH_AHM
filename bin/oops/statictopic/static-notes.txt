@@ -1,0 +1,64 @@
+Access Modifier:-
+----------------
+	1.private
+	2.default
+	3.protected
+	4.public
+
+
+Non-Access Modifier:-
+---------------------
+	==> static,abstract,final,strictfp,volatile,synchronized,transient
+
+static(Non-Access Modifier):-
+-----------------------------
+	1. Dm's(static---Class level Variable)
+	2. Member Function(static member function==Static Dm's Initialise)
+	3. class(Inner class)
+---------------------------------------------------------------------------------------------------------------------------------------
+Student--[rno,name,std,marks,schoolName(Single School)]
+-------------------------------------------------------
+
+    s1		   s2		   s3
+-------------------------------------------------
+rno=1		|rno=11		|rno.21		|---UNIQUE / Non-Static===> "Per Object Memory allocation"
+name		|name		|name		|---UNIQUE / Non-Static===> "Per Object Memory allocation"
+std		|std		|std		|---UNIQUE / Non-Static===> "Per Object Memory allocation"
+marks		|marks		|marks		|---UNIQUE / Non-Static===> "Per Object Memory allocation"
+-------------------------------------------------
+
+		schoolName = "Google"		---SAME for ALL (Only One Copy)--===> "Per Class ONE COPY Memory allocation"
+
+
+	Student.schoolName = "Google";(static way)
+
+	s1.schoolName = "DPS";	
+	SOP(s2.schoolName);// DPS
+	
+	s2.schoolName = "ABC";
+	
+	SOP(s1.schoolName);// Google
+	SOP(s2.schoolName);// Google
+	SOP(s3.schoolName);// Google
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

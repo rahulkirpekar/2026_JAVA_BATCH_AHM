@@ -1,0 +1,121 @@
+Inheritance:- To reuse the code(Code Reusiblity)
+--------------
+		A(no1)---ParentClass/Super/Base
+		|
+		B(no2)---ChildClass/Derived/Sub
+--------------------------------------------------------------------------------------------
+
+Class Properties = [1. Data Members + 2. Member Function]
+
+
+				Type of Relation
+				-----------------
+
+
+
+		1. IS-A Relation			2. HAS-A Relation
+		------------------			------------------
+			|				===> Aggregation
+			|
+		Type of Inheritance
+		--------------------
+			|
+			|
+		    |------------------------------------------------------------->2. interface(Abstraction)
+		1. By Class								|		
+		--------------								|		
+		    |									|
+------------------------------------------------			---------------------------------
+    |		    |			     |				    |			    |		
+------------	------------		-------------			------------		-------------
+1. Single	2.MultiLevel		3. Hierarchial			4. Multiple		5. Hybrid
+------------	------------		-------------			------------		-------------
+	A(no1)		A(no1)			A(no1)			A(no1)	B(no2)				A(no1)
+	|		|			|			|	|				|
+	B(no2)		B(no2)		   ------------			----------			-----------------
+A obj;// no1		|		   |	      |			    |				|		|
+B obj;// no1,no2	C(no3)		   B(no2)     C(no3)		    C(no3)			B(no2)		C(no3)
+		A obj;// no1		A obj;// no1	   		A obj;// no1			|		|
+		B obj;// no1,no2	B obj;// no1,no2		B obj;// no2			-----------------
+		C obj;// no1,no2,no3	C obj;// no1,no3		C obj;// no1,no2,no3			|
+														D(no4)
+													A obj;// no1
+													B obj;// no1,no2
+													C obj;// no1,no3
+													D obj;// no1,no2,no3,no4
+					
+	
+
+	
+
+
+
+class Address
+{
+	String city,state;
+}
+class Person
+{
+	// Has A Relation	
+	Address address = new Address();
+}
+
+
+
+
+	Person HAS-A Address// TRUE Has-A Relation
+
+	Address IS-A Person// 	FALSE
+
+
+	Address
+	  |
+	Person	
+
+	
+
+	Person IS A Employee// 	
+
+
+
+	Person (Parent Class)
+	  |	
+	Employee (Child Class)
+
+
+	Employee IS A Person // TRUE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+

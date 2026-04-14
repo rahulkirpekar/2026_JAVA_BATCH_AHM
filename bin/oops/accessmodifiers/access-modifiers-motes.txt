@@ -1,0 +1,128 @@
+				Modifiers
+				   |
+	|---------------------------------------------------------|
+1. Access Modifiers					2. Non-Access Modifiers	
+---------------------					-------------------------
+	1.private(Within class)
+	    |	
+	2.JavaScope--Default(Within Package)
+	    |
+	3.protected(Within class + Within Package + Outside Package(IS-A Relation))
+	    |	
+	4.public(Can Access Everywhere)
+-------------------------------------------------------------------------------------------------------------------------------------------------
+1.private :- Dm's , Mf's , Constructor 
+
+2. javaScope(Default Scope) :-  Dm's , Mf's, class , Constrctor
+
+3. protected :-  Dm's , Mf's, 
+
+4. public:- Dm's , Mf's, class , Constrctor
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+Access Modifiers:-
+---------------------
+
+	---------------------------------------------------------------------------------------------------
+                         SAME PACKAGE 	  SAME PACKAGE    SAME PACKAGE    OUTSIDE PACKAGE  OUTSIDE PACKAGE	
+			 SAME CLASS 	  OTHER CLASS 	  CHILD CLASS 	  OTHER CLASS 	   CHILD CLASS 
+	---------------------------------------------------------------------------------------------------
+	private		|     YES	|    NO		|    NO		|     NO	|    NO		|	
+	-------------------------------------------------------------------------------------------------
+	Default		|     YES	|    YES	|    YES	|     NO	|    NO		|	
+	-------------------------------------------------------------------------------------------------
+	protected	|     YES	|    YES	|    YES	|     NO	|    YES(IS-A)	|
+	-------------------------------------------------------------------------------------------------
+	public		|     YES	|    YES	|    YES	|     YES 	|    YES	|
+	-------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------
+1. private -- Within class
+2. Default--- Within Package(Package level Private)
+3. Protected--SAME Package + Outside Package(IS-A)
+4. Public - Cann access everywhere
+----------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

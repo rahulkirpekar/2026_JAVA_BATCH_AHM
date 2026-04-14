@@ -1,0 +1,44 @@
+			Abstraction
+
+	0% to 100%			100%
+	--------------------		--------------------				
+	1. Abstract Class		2. interface(Pure Abstraction)
+	--------------------		--------------------
+
+interface A
+{
+
+}
+
+
+interface:-
+------------
+	1. Constant Variables(Dm's---public static final)
+	2. method
+		1. Abstract Method--[public abstract]
+			
+		2. Non-Abstract Method 
+			1. static method
+			2. default method
+			3. private method
+------------------------------------------------------------------------------------------------
+
+	class		interface		interface		class
+	 |--extends	  |--implements		  |--extends		  |---X(Not possible)	
+	class		class			interface		interface
+
+------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+					
