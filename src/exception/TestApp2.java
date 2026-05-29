@@ -1,36 +1,52 @@
 package exception;
 
-import java.io.IOException;
 import java.util.Scanner;
 
 public class TestApp2 
 {
-	public static void isValidForVote(int age) throws IOException
-	{
-		if(age < 18) 
-		{
-			// raise exception
-			throw new IOException("\nInavlid Age,\n\tPlease enter Valid Age.");
-		}else 
-		{
-			System.out.println("Welcom for Vote");
-		}
-	}
 	public static void main(String[] args) 
 	{
 		Scanner sc = new Scanner(System.in);
 		
-		System.out.println("Enter Age for Vote : ");
-		int age = sc.nextInt();
+		System.out.println("Enter No1 : ");
+		int no1 = sc.nextInt();
+		System.out.println("Enter No2 : ");
+		int no2 = sc.nextInt();
+		
+		int ans = 0;
+		
+		// try with catch
+		// try with Multiple catch block
 		
 		try 
 		{
-			isValidForVote(age);
+			// raise Exception
+			ans = no1 / no2;
 			
-		} catch (Exception e) 
+			int a[] = new int[5];
+			a[4] =10;
+			
+			String value = null;
+			System.out.println(value.length());
+			
+		}
+		catch(ArithmeticException e) 
 		{
+			System.out.println("Exception Handled By Catch Block");
 			e.printStackTrace();
 		}
-		System.out.println("After Exception ===");
+		catch(ArrayIndexOutOfBoundsException e) 
+		{
+			System.out.println("Exception Handled By Catch Block");
+			e.printStackTrace();
+		}
+		catch(Exception e) 
+		{
+			System.out.println("===>Exception Handled By Catch Block");
+			e.printStackTrace();
+		}
+
+		System.out.println("Ans : " + ans);
+		
 	}
 }

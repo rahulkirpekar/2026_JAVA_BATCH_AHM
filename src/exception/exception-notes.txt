@@ -1,0 +1,114 @@
+Exception :- Abnornal Scenario. ==> JVM Abnormal Terminate.
+-----------
+
+	Statement----1
+	Statement----2
+	Statement----3
+	Statement----4
+	Statement----5---raise Exception---Code Crashed
+	Statement----6
+	Statement----7
+	Statement----8
+	Statement----9
+	Statement----10
+
+
+
+1. ArithmeticException:-
+----------------------------
+	ans = no1 / no2(0);// raise Exception
+
+
+
+2. ArrayIndexOutofBoundException(int a[] = new int[5];)
+3. StringIndexOutOfBoundsException
+4.NullPointerException
+5.NumberFormatException
+6.InputMismatchException
+7.ClassCastException
+------------------------------------------------------------------------------------------------------------------------------
+
+
+				Type of Exception
+				--------------------
+
+		1. checked Exception			2. Un-checked Exception
+		------------------------		------------------------
+		Compiletime Exception--Compiler		Runtime Exception---Runtime---JVM
+
+
+
+
+				Hierarchy of Exception
+				-----------------------
+		
+					Throwable(C)
+					   |
+					Exception(C)
+					   |
+					   |
+					   |
+		---------------------------------------------------------
+		|--checked Exception					|--Unchecked Exception
+---IOException							RuntimeException(C)	
+---FileNotFoundException						|
+---ClassNotFoundException,...				--ArithmeticException
+							--ArrayIndexOutofBoundException
+							--StringIndexOutOfBoundsException
+							--NullPointerException
+							--NumberFormatException
+							--InputMismatchException
+							--ClassCastException,...
+							
+
+
+		
+
+
+
+Exception Handling:-	
+--------------------------
+
+		try...catch...finally
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

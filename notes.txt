@@ -1,0 +1,46 @@
+OOPs
+	1. class
+	2. object
+	3. object with method
+	4. object ,method with array
+	5. constructor and overloadding
+	6. static topic
+	7. final topic
+	8. inheritance - 5 type imp
+	9. polymorphism
+		1. method oveerloadding 
+		2. method overridding
+	10. abstraction
+		1. abstract class
+		2. interface
+-------------------------------------------------------------
+String
+	1. Immutable--String
+	2. Mutable---StringBuffer and StringBuilder
+-------------------------------------------------------------
+Exception
+-------------------------------------------------------------
+IO
+-------------------------------------------------------------
+InnerClass
+-------------------------------------------------------------
+Collection
+-------------------------------------------------------------
+MultiThreadding
+-------------------------------------------------------------
+JDBC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
