@@ -45,8 +45,6 @@ public class TestApp2
 			System.out.println("===>Exception Handled By Catch Block");
 			e.printStackTrace();
 		}
-
 		System.out.println("Ans : " + ans);
-		
 	}
 }
